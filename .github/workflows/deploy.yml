@@ -24,8 +24,11 @@ jobs:
           username: ${{ secrets.RPI_USER }}
           key: ${{ secrets.RPI_SSH_KEY }}
           script: |
+            set -e
+
             cd /home/mati/n8n/card-dsc-openclaw
-            git pull origin main
+            git fetch origin main
+            git reset --hard origin/main
 
             cd /home/mati/n8n
             docker compose up -d --build card-renderer
