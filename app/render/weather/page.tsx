@@ -2,7 +2,7 @@ import Weather from "@/components/Weather";
 
 export default function WeatherRender() {
     return (
-        <div id="weather-board" className="flex w-fit flex-row items-start p-4 rounded-xl gap-4 bg-stone-900">
+        <div id="weather-board" className="flex w-fit flex-row items-start gap-4 rounded-xl bg-stone-900 p-4 text-white">
             <Weather
                 city="Kraków"
                 date="Wtorek · 18 sierpnia 2026"
