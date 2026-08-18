@@ -11,7 +11,7 @@ import {
 
 type WeatherIconProps = {
   code: number;
-  className?: string;
+  className: string;
 };
 
 function iconFor(code: number) {
@@ -28,7 +28,7 @@ function iconFor(code: number) {
   return { Icon: PiCloudLight, color: "text-slate-300" };
 }
 
-export default function WeatherIcon({ code, className = "h-16 w-16" }: WeatherIconProps) {
+export default function WeatherIcon({ code, className }: WeatherIconProps) {
   const { Icon, color } = iconFor(code);
   return <Icon className={`${className} ${color}`} />;
 }

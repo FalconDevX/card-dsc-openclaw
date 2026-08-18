@@ -72,7 +72,7 @@ export default function Weather({
           </span>
         </div>
 
-        <WeatherIcon code={weatherCode} />
+        <WeatherIcon code={weatherCode} className="h-16 w-16" />
       </div>
 
       <div className="mt-2 text-xs text-zinc-500">
